@@ -24,3 +24,7 @@ h1 > a {
 a {
     text-decoration: none !important;
 }
+
+.footnote-definition p {
+    display: inline;
+}
